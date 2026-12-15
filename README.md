@@ -108,6 +108,22 @@ $francisco = [
 ### 📊 On GitHub
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/franciscoEdouard/franciscoEdouard/main/metrics/stats.svg" alt="GitHub stats" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/franciscoEdouard/franciscoEdouard/main/metrics/languages.svg" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=franciscoEdouard&hide_border=true&background=0b1622&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/franciscoEdouard/franciscoEdouard/main/metrics/calendar.svg" alt="Contribution calendar" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/franciscoEdouard/franciscoEdouard/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/franciscoEdouard/franciscoEdouard/output/github-snake.svg" />
